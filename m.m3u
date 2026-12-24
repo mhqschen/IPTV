@@ -51,7 +51,7 @@ http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001196/index.m3u8
 http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001203/index.m3u8
 #EXTINF:-1 tvg-name="法治天地" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/法治天地.png" group-title="上海频道",法治天地
 http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001195/index.m3u8
-#EXTINF:-1 tvg-name="哈哈炫动" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/哈哈炫动.png" group-title="上海频道",哈哈炫动卫视
+#EXTINF:-1 tvg-name="哈哈炫动" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/哈哈炫动.png" group-title="上海频道",哈哈炫动
 http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001232/index.m3u8
 #EXTINF:-1 tvg-name="金色学堂" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/金色学堂.png" group-title="上海频道",金色学堂
 http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001194/index.m3u8
